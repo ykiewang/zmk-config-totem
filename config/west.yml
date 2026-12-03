@@ -11,6 +11,6 @@ manifest:
       import: app/west.yml
     - name: zmk-keybeacon
       remote: ykiewang
-      revision: v1.3.2
+      revision: v1.4.0
   self:
     path: config
